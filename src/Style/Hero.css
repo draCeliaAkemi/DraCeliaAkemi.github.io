@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+.hero
+{
+    background-image: url(../assets/hero.jpeg) ;
+    background-size: cover
+}
+
+
+.h-hero
+{
+    height: 80vh;
+}
+
+.fade-white-90{
+    background: linear-gradient(
+        to right,
+        white 10%,
+        transparent 100%
+        
+    );
+}
+
+.text-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.w-hero
+{
+    width: 52vw;
+}
+
+.hero-title
+{
+    font-family: 'Playfair Display', serif;
+
+}

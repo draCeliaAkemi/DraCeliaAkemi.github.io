@@ -14,11 +14,7 @@ export default function Conteudo()
                     </p>
                     
                 </div>
-                
-                
             </section>
-
-
             <section id="tratamentos" className="container py-5">
 
             <div className="text-center mb-5">
